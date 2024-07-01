@@ -1,0 +1,21 @@
+[project]
+name = "configmerge"
+version = "1.5.0"
+readme = "README.md"
+description = "A Hierarchical Config Merger CLI"
+requires-python = ">=3.8"
+dependencies = []
+
+[project.scripts]
+configmerge = "configmerge.cli:main"
+
+[build-system]
+requires = ["setuptools>=61.0.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["merge_pkg"]
+
+[project.urls]
+Homepage = "https://github.com/NightOwlDevelopers/configmerge"
+Repository = "https://github.com/NightOwlDevelopers/configmerge"
